@@ -88,6 +88,12 @@ export default function HeroScene() {
     <section className="hs" id="top" aria-label="idala: nail sets from your photos" onMouseMove={onMove} onMouseLeave={onLeave} ref={sceneRef}>
       <div className="hs-copy">
         <span className="hs-chip"><span className="hs-dot" aria-hidden />{access.email ? 'Up to 3 photos in · 3 nail sets out' : `${FREE_CREDITS} free runs · no card needed`}</span>
+        <a
+          className="hs-chip hs-award"
+          href="https://www.perfectcorp.com/business/blog/general/youcam-api-skin-ai-ecommerce-vto-hackathon-winners"
+          target="_blank"
+          rel="noreferrer"
+        >🏆 YouCam API Hackathon 2nd Place</a>
         <h1 className="hs-title">
           Turn your photos into nails, <em>on your own hand</em>
         </h1>

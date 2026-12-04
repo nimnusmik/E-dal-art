@@ -1140,6 +1140,8 @@ a.xp-pill::after, button.xp-pill::after { content: ''; position: absolute; inset
   font-size: 12px; font-weight: 600; color: #16161e;
 }
 .hs-dot { width: 7px; height: 7px; border-radius: 50%; background: #34c759; }
+.hs-award { margin-left: 8px; text-decoration: none; }
+.hs-award:hover { background: #fff; }
 .hs-title { font-size: clamp(42px, 5.4vw, 72px); line-height: 0.98; letter-spacing: -0.045em; font-weight: 500; margin: 18px 0; color: #16161e; }
 .hs-title em { font-style: normal; background: linear-gradient(90deg, #ff6fa8, #7a8cff); -webkit-background-clip: text; background-clip: text; color: transparent; }
 /* H4: 단계 칩 · 업로드 칸 · 예시 사진 · YouCam 라벨 (2026-11-01) */

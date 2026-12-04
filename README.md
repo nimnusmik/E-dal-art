@@ -1,5 +1,11 @@
 # 이달아 (Idala)
 
+[![YouCam API Hackathon 2nd Place](https://img.shields.io/badge/YouCam%20API%20Hackathon%202026-%F0%9F%8F%86%202nd%20Place-ff6fa8)](https://www.perfectcorp.com/business/blog/general/youcam-api-skin-ai-ecommerce-vto-hackathon-winners)
+[![Devpost](https://img.shields.io/badge/Devpost-idala-003e54)](https://devpost.com/software/idala)
+
+Perfect Corp이 주최한 YouCam API Skin AI & eCommerce VTO Hackathon(등록 1,699명, 제출 447개)에서 2위를 수상했다.
+[수상 발표 블로그](https://www.perfectcorp.com/business/blog/general/youcam-api-skin-ai-ecommerce-vto-hackathon-winners) · [Devpost 제출 페이지](https://devpost.com/software/idala)
+
 영감 사진 1~3장을 올리면 이달의 네일 아트 시안을 콜라주로 만들어주는 모바일 웹앱.
 스펙: `docs/superpowers/specs/2026-07-07-nailspo-design.md`
 
